@@ -12,7 +12,7 @@ My personal Zsh configuration, in a single `.zshrc` file.
 ## Installation
 
 ```sh
-git clone <your-repo-url> ~/dotfiles_zsh
+git clone https://github.com/fonta81/.Backzshrc.git ~/dotfiles_zsh
 ln -sf ~/dotfiles_zsh/.zshrc ~/.zshrc
 source ~/.zshrc
 ```
