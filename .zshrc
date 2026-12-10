@@ -37,6 +37,7 @@ autoload -U compinit && compinit
 
 # Plugins de Oh My Zsh (asegúrate de tener clonados zsh-autosuggestions y zsh-syntax-highlighting)
 plugins=(
+  z
   git
   zsh-autosuggestions
   zsh-syntax-highlighting
