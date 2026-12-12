@@ -63,6 +63,7 @@ alias gg="lazygit"
 alias n="nvim"
 alias nn="gio open ."
 alias co="codium ."
+alias opus="yt-dlp -x --audio-format opus --audio-quality 0"
 
 # pokemon
 alias pk="pokemon-colorscripts -r --no-title"
