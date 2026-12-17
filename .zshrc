@@ -63,6 +63,8 @@ alias gg="lazygit"
 alias n="nvim"
 alias nn="gio open ."
 alias co="codium ."
+
+# Dowload Multimedia
 alias opus="yt-dlp -x --audio-format opus --audio-quality 0"
 alias mp4="yt-dlp -f 'bv*[height<=1080][ext=mp4]+ba[ext=m4a]/b[height<=1080][ext=mp4]/bv*[height<=1080]+ba/b' --merge-output-format mp4"
 
