@@ -53,7 +53,7 @@ fi
 # 5. ALIASES
 # ==========================================
 
-# clear 
+# clear
 alias c="clear"
 alias cc="clear && pokemon-colorscripts -r --no-title"
 
