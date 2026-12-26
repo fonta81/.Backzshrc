@@ -5,7 +5,7 @@ My personal Zsh configuration, in a single `.zshrc` file.
 ## Requirements
 
 - `zsh` + [Oh My Zsh](https://ohmyz.sh/)
-- Plugins: `zsh-autosuggestions`, `zsh-syntax-highlighting`
+- Plugins: `zsh-autosuggestions`, `zsh-syntax-highlighting`, `z`
 - `nvim`, `yazi`, `lazygit`
 - Optional: `pokemon-colorscripts`, Homebrew
 
