@@ -79,7 +79,6 @@ alias nir="cd ~/.config/niri/"
 alias nv="cd ~/.config/nvim"
 alias ng="cd ~/.config/ghostty"
 
-# editor shortcuts
 alias nz="cd ~/.zshrc"
 
 # Fedora
