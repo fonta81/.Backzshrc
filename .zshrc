@@ -80,7 +80,7 @@ alias nv="cd ~/.config/nvim"
 alias ng="cd ~/.config/ghostty"
 
 # editor shortcuts
-alias nz="nvim ~/.zshrc"
+alias nz="cd ~/.zshrc"
 
 # Fedora
 alias update="sudo dnf upgrade --refresh"
