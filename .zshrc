@@ -83,6 +83,7 @@ alias nz="cd ~/dotfiles_zsh"
 # Fedora
 alias update="sudo dnf upgrade --refresh"
 alias brewup="brew update && brew upgrade && brew cleanup"
+alias flatup=""
 
 #Docker
 alias dk="docker"
