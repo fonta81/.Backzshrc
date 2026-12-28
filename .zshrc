@@ -92,6 +92,9 @@ alias dkb="docker build"
 alias dkup="docker compose up"
 alias dkclean="docker system prune -a"
 
+# Git
+alias ggi="git init"
+
 #Mis aplicaciones
 alias initru="~/Documentos/01-proyectos_personales/Rust/Initru/target/release/InitRu"
 
