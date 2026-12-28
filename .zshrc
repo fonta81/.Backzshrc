@@ -94,6 +94,7 @@ alias dkclean="docker system prune -a"
 
 # Git
 alias ggi="git init"
+alias gge="git commit --allow-empty -m 'chore: empty commit'"
 
 #Mis aplicaciones
 alias initru="~/Documentos/01-proyectos_personales/Rust/Initru/target/release/InitRu"
