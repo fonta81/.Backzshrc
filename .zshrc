@@ -98,6 +98,7 @@ alias gge="git commit --allow-empty -m 'chore: empty commit'"
 alias ghpub="gh repo create --public --source=. --push"
 alias ghpriv="gh repo create --private --source=. --push"
 alias ghdesc="gh repo edit --description"
+alias gskip="git update-index --no-skip-worktree"
 
 #Mis aplicaciones
 alias initru="~/Documentos/01-proyectos_personales/Rust/Initru/target/release/InitRu"
