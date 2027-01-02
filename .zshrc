@@ -96,6 +96,7 @@ alias dkclean="docker system prune -a"
 alias ggi="git init"
 alias gge="git commit --allow-empty -m 'chore: empty commit'"
 alias gskip="git update-index --skip-worktree"
+alias gnoskip="git update-index --no-skip-worktree"
   # Github
 alias ghpub="gh repo create --public --source=. --push"
 alias ghpriv="gh repo create --private --source=. --push"
